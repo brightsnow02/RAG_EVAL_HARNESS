@@ -1,0 +1,15 @@
+# secrets - never commit your real keys
+.env
+.env.*
+!.env.example
+
+# generated artifacts
+chroma_db/
+results/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+dataset.zip
+temp_unzip/

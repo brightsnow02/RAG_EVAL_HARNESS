@@ -1,0 +1,59 @@
+{
+  "strategy": "agent",
+  "summary_metrics": {
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.9476248792649562,
+    "context_precision": 0.83333333325,
+    "context_recall": 1.0
+  },
+  "results": [
+    {
+      "question": "Where are the spare tyre and toolkit located in an Aventro hatchback?",
+      "answer": "In an Aventro hatchback, the spare tyre is located under the boot floor in the rear compartment. The toolkit is usually secured next to the spare tyre or inside a side panel of the boot.",
+      "reference": "In an Aventro hatchback the spare tyre is under the boot floor in the rear compartment, and the toolkit is usually secured next to the spare tyre or inside a side panel of the boot.",
+      "contexts": [
+        "# Aventro Motors: How to Change a Tyre\n\nChanging a flat tyre is a basic and essential automotive skill for every Aventro Motor car owner. This guide will walk you through:\n\n- Steps to change a tyre\n- Where the spare tyre and toolkit is found in all Aventro models\n- General tips and safety instructions\n\n---\n\n## Where to Find the Spare Tyre & Toolkit in Aventro Models\n\n| Model Type   | Common Location of Spare Tyre & Toolkit         |\n|--------------|------------------------------------------------|\n| Hatchback    | Under the boot floor in the rear compartment   |\n| Sedan        | Under the boot floor in the trunk              |\n| SUV          | Under the boot floor or mounted underneath the rear of the car |\n| (All Models) | Toolkit is usually secured next to the spare tyre or inside a side panel of the boot/trunk |\n\n**Note:** All variants (Petrol/Diesel/Electric/Hybrid) follow the same compartment arrangement. ---\n\n## Steps to Change a Tyre\n\n### 1.",
+        "# Aventro Pulse Hatchback\n\n**Aventro Motors Pvt. Ltd.**  \nAventro Tower, Sector 18, Gurgaon, Haryana - 122018, India  \nContact: +91 124 1234567  \nEmail: info@aventromotors.com  \n\n---\n\n## Overview\n\n**Aventro Pulse Hatchback** is the perfect blend of peppy performance, efficiency, and feature-rich technology, making it an ideal city companion. With striking looks and a youthful personality, Pulse is as versatile as your everyday needs.",
+        "---\n\n## **Buy with Confidence**\n\nFind your dream pre-owned Aventro model — hatchback, sedan, SUV, electric, hybrid & more — with nationwide **service support** at over 20+ major cities. **Visit our website** or nearest Aventro dealership for current certified pre-owned inventory and ongoing offers. ---\n\n### **Contact Us**\n**Aventro Motors Pvt. Ltd.**  \nAventro Tower, Sector 18, Gurugram, Haryana 122018, India  \n📞 +91 124 1234567  \n✉️ info@aventromotors.com  \n\n---\n\n> *Aventro Certified Pre-Owned Cars — Inspected, Assured, Trusted.*\n\n---"
+      ],
+      "scores": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9435,
+        "context_precision": 1.0,
+        "context_recall": 1.0
+      }
+    },
+    {
+      "question": "What should you do with the lug nuts before lifting an Aventro car with the jack?",
+      "answer": "Before lifting the car, you should use the lug wrench to loosen the lug nuts slightly by turning them counter-clockwise (do not remove them fully at this stage).",
+      "reference": "Loosen the lug nuts slightly by turning them counter-clockwise with the lug wrench, but do not remove them fully before jacking up the vehicle.",
+      "contexts": [
+        "### 5. Lift the Vehicle with the Jack\n\n- Position the jack under the jacking point nearest to the flat tyre. Refer to your owner’s manual for the exact point. - Raise the vehicle until the flat tyre is about 6 inches above the ground. ### 6. Remove the Lug Nuts and Tyre\n\n- Unscrew the lug nuts completely. - Remove the flat tyre and set it aside. ### 7. Mount the Spare Tyre\n\n- Line up the holes and push the spare onto the hub. - Replace the lug nuts and tighten them by hand. ### 8. Lower the Vehicle\n\n- Carefully lower the car with the jack until the tyre touches the ground firmly. - Remove the jack.",
+        "Park Safely\n\n- Pull over to a safe, flat location away from traffic. - Turn on your hazard lights. - Apply the handbrake. - Place wheel wedges/blocks (if available) to prevent vehicle movement. ### 2. Gather Tools\n\nYou will need:\n- Spare tyre (found as per table above)\n- Jack (usually in toolkit)\n- Lug wrench (in toolkit)\n- Wheel wedges/blocks (optional)\n- Vehicle owner's manual (for reference)\n\n### 3. Remove the Wheel Cover/Hubcap\n- If your wheel has a cover, use the flat end of the wrench or the provided lever to gently pry it off. ### 4. Loosen the Lug Nuts\n- Use the lug wrench to turn the lug nuts counter-clockwise. - Loosen them slightly – do not remove fully at this stage.",
+        "**Remove the Prop Rod** (if applicable) and place it back into its holder. 2. **Lower the Hood Gently** to about 30 cm (1 foot) above the latch, then allow it to drop shut. 3. **Check it is Securely Latched** by pressing gently on the front edge—do not slam. ---\n\n## Safety Tips\n\n- Never open the hood while the car is moving. - Allow engine components to cool before touching. - Always ensure the hood is closed securely before driving. **For any difficulties or if the hood does not open as expected, refer to your Aventro Owner’s Manual or visit your nearest Aventro Service Center.**\n"
+      ],
+      "scores": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9112,
+        "context_precision": 0.5,
+        "context_recall": 1.0
+      }
+    },
+    {
+      "question": "How high should the car be raised when changing a flat tyre on an Aventro?",
+      "answer": "When changing a flat tyre on an Aventro, the vehicle should be raised until the flat tyre is about **6 inches** above the ground.",
+      "reference": "Raise the vehicle until the flat tyre is about 6 inches above the ground, with the jack placed under the jacking point nearest to the flat tyre.",
+      "contexts": [
+        "### 5. Lift the Vehicle with the Jack\n\n- Position the jack under the jacking point nearest to the flat tyre. Refer to your owner’s manual for the exact point. - Raise the vehicle until the flat tyre is about 6 inches above the ground. ### 6. Remove the Lug Nuts and Tyre\n\n- Unscrew the lug nuts completely. - Remove the flat tyre and set it aside. ### 7. Mount the Spare Tyre\n\n- Line up the holes and push the spare onto the hub. - Replace the lug nuts and tighten them by hand. ### 8. Lower the Vehicle\n\n- Carefully lower the car with the jack until the tyre touches the ground firmly. - Remove the jack.",
+        "# Aventro Motors Pvt. Ltd. **Head Office:**  \nAventro Tower, Sector 18, Gurgaon, Haryana - 122018, India  \n**Contact:** +91 124 1234567  \n**Email:** info@aventromotors.com\n\n---\n\n## Model Focus: Aventro Glory SUV\n\n### Overview\n\nThe **Aventro Glory** is Aventro’s flagship SUV designed to deliver outstanding comfort, performance, and cutting-edge technology. Blending power, style, and the latest automotive innovations, the Glory caters to all types of drivers—from families to adventure enthusiasts. ---\n\n### Key Specifications\n\n- **Seating Capacity:** 5\n- **Transmission Options:** 6-speed manual / 7-speed automatic (variant specific)\n- **Boot Space:** 505 litres\n- **Infotainment:** Up to 11-inch advanced touchscreen system\n- **ADAS:** Level 1 & 2 (consult variants)\n- **Safety:** 6 airbags, ABS with EBD, ESC, 360-degree camera (ZX)\n- **Tyre Size:** 17-inch & 18-inch alloy wheels (variant specific)\n- **Upholstery:** Premium fabric & leather (ZX)\n- **Audio:** Standard/Advanced Harman Kardon system (ZX)\n- **Notable Features:** Sunroof, Automatic Climate Control, Keyless Entry, Wireless Charging\n\n---\n\n## Variants & Prices",
+        "# Aventro Motors: How to Change a Tyre\n\nChanging a flat tyre is a basic and essential automotive skill for every Aventro Motor car owner. This guide will walk you through:\n\n- Steps to change a tyre\n- Where the spare tyre and toolkit is found in all Aventro models\n- General tips and safety instructions\n\n---\n\n## Where to Find the Spare Tyre & Toolkit in Aventro Models\n\n| Model Type   | Common Location of Spare Tyre & Toolkit         |\n|--------------|------------------------------------------------|\n| Hatchback    | Under the boot floor in the rear compartment   |\n| Sedan        | Under the boot floor in the trunk              |\n| SUV          | Under the boot floor or mounted underneath the rear of the car |\n| (All Models) | Toolkit is usually secured next to the spare tyre or inside a side panel of the boot/trunk |\n\n**Note:** All variants (Petrol/Diesel/Electric/Hybrid) follow the same compartment arrangement. ---\n\n## Steps to Change a Tyre\n\n### 1."
+      ],
+      "scores": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9882,
+        "context_precision": 1.0,
+        "context_recall": 1.0
+      }
+    }
+  ]
+}

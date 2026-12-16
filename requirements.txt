@@ -1,0 +1,29 @@
+# Tested with Python 3.12 (3.10+ should work). Ranges are capped at the next
+# major version so a future breaking release can't silently break the project.
+
+# LangChain / LangGraph
+langchain-core>=1.9,<2
+langchain-community>=0.4,<0.5
+langchain-text-splitters>=1.2,<2
+langchain-experimental>=0.4,<0.5
+langgraph>=1.3,<2
+
+# Providers + vector store
+langchain-google-genai>=4.6,<5      # Gemini (free API key)
+langchain-openai>=1.8,<2            # optional: any OpenAI-compatible API (OpenAI, Groq, OpenRouter, Ollama)
+langchain-huggingface>=1.3,<2       # local embeddings
+sentence-transformers>=3.0          # local embedding + cross-encoder reranker models
+langchain-chroma>=1.2,<2
+chromadb>=1.5,<2
+
+# Evaluation + retrieval
+ragas>=0.4.4,<0.5
+datasets>=3.0
+rank_bm25>=0.2.2
+
+# Utilities
+pandas>=2.2
+numpy>=1.26
+tqdm
+python-dotenv
+pytest>=8.0
